@@ -1,0 +1,21 @@
+* Lists
+-helps to put elements in sequence
+
+* Types of Lists
+1- Ordered Lists
+- list which has an Ordered
+- has attributes: type, start, reversed
+- have 5 types: 1,A,a,I,I
+- default type in normal ordered list is number from 1
+
+2- Unordered Lists
+- it does not have any order or numbering
+- have attributes: type
+- have only 4 basic types: disc, circle, square and none
+- default type in normal unordered list is disc
+
+3- Nested Lists
+- when lists are defined inside of another list 
+- if unordered list is used in ordered list, it's default becomes circle
+- if we define one more nested unordered list in that then it's default becames square and than all later also became square
+- deault of ordered list will not change
