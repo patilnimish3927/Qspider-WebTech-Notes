@@ -1,0 +1,33 @@
+* HTML
+- html stands for hypertext markup language
+- it is used to create structure of webpages
+- currently have 5 versions, we use html5
+- introduced by Tim berner's lee in 1991
+- to create html file we have to use .html extension
+
+* Structure of html
+<!Doctype html> -> version of html (current version html5)
+    <html> -> root element
+        <head>
+            <meta   > -> information about data
+            <title></title> -> title of the page
+        </head>
+        <body>
+            //main code
+        </body>
+    </html>
+
+* Tags
+- tags are nothing but predefined keywords which helps you to display content on UI.
+- tags are always wrapped inside angular brackets.
+- there are 2 types of tags: Pair tags and Unpaired tags
+
+* Heading
+- we have 6 heading tags with 6 sizes
+- h1, h2, h3, h4, h4, h5, h6
+
+* Formating tags
+- use lorem to get words
+- write loremx where x is number of words
+- write lorem*x where x is number of lines
+- use alt z to format line which is too long

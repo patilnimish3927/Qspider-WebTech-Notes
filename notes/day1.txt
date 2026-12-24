@@ -1,0 +1,21 @@
+* Webpage:- single page containing related information
+
+* Website:- multiple related webpages which are interconnected with each others
+Types of Websites:
+1- static website: website which provides same information to each user. Its content do not change by user interaction. ex. w3cube, wikipedia, etc.
+2- dynamic website: website which provide different information depending on different users. Its contents may changes according to user actions. ex. youtube, instagram, etc.
+
+* WebApplication:-  It is website which provide more functionalities
+Types of WebApplication:
+1- Single page WebApplication: application which contains single webpage which do not reload once it is loaded. ex. youtube, linkedin, instagram, etc.
+2- Multipage WebApplication: application which contains multiple related webpages, which are interconnected with each others and it navigates the user to next page and reloads the page each time. eg. ecomerce websites, amazon,etc.
+
+* HTML:- Hypertext Markup Language
+- structure of webpage
+- saved with extension with .html
+
+* how web works
+- user search for something on browser
+- browser sends request to server via DNS, where DNS converts request to ipaddress
+- server send back response to DNS
+- then DNS converts it back to url and send to browser which are shown to user

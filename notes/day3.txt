@@ -1,0 +1,30 @@
+* Elements
+- elements are tags which are holding some content
+- ex. <opening> content </closing>
+
+* Type of elements
+
+1 Inline Level Elements
+- these elements will occupy only the content space
+- next inline element comes after previous inline element on same line
+- we can't assign height and width to the inline level elements
+- ex. <span>
+
+2 Block Level Elements
+- these are the elements which occupy whole width of viewport
+- we can assign height and width to the block level elements
+- ex. <div> 
+
+* Attributes
+- Attributes are nothing but properties which defines extra information to the elements
+- Attributes must be declared in opening tags
+- Attributes are case sensitive
+- ex. src, title, id, class, etc
+
+* Image tag
+- image tags are used to embed an image into the webpage by linking to an external or local image file
+- it is an self closing tag
+- it has inline block level behaviour
+- it accept 2 attributes:
+	src- specifies the path or url of the image
+	alt- it provides alternative text read by screen readers and displayed if the image fails to load
