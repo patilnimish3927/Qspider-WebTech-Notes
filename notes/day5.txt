@@ -1,0 +1,14 @@
+* Icons
+- search 'font cons' to get website to use icons
+- search ;font cdn' to get website to import its library
+- put below library in head tag 
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+* Anchor tag
+- used to create links of img, text, icons, buttons after clicking which it redirect user to a specific path or url
+- it has 1 attributes which is href
+- in href we enter url or path of place where we want to redirect the user when he clicks the link
+
+
+- created anchorTask.html

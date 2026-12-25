@@ -1,21 +1,24 @@
-* Lists
--helps to put elements in sequence
+* Html Lists
+- html list is used to display collection of related items in a structured and organised format
+- there are two types of list: ordered list and unordered list
 
 * Types of Lists
 1- Ordered Lists
+- and ordered list displays the items in a specific sequence using numbers, alphabets and roman numbers
 - list which has an Ordered
-- has attributes: type, start, reversed
-- have 5 types: 1,A,a,I,I
+- we have 3 attributes: 
+    - type: it specifies the numbering style, we can pass 5 values inside type (1, A, a, I, i)
+    - start: it specifies the starting position of number
+    - reversed: it displays the list items in a descending order
 - default type in normal ordered list is number from 1
 
 2- Unordered Lists
-- it does not have any order or numbering
-- have attributes: type
-- have only 4 basic types: disc, circle, square and none
+- an unordered list displayes the items using bullet values instead of numbers
+- here we have only one attributes, i.e. type attribute which specifies type of symbol(disc, circle, square, none)
 - default type in normal unordered list is disc
 
-3- Nested Lists
-- when lists are defined inside of another list 
+* Nested Lists
+- lists inside of another list 
 - if unordered list is used in ordered list, it's default becomes circle
 - if we define one more nested unordered list in that then it's default becames square and than all later also became square
 - deault of ordered list will not change
